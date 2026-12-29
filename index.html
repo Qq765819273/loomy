@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14161a" />
+    <title>LOOMY · 重建版演示</title>
+    <meta name="description" content="LOOMY 品牌与作品集站点（重建版演示，非原始应用）" />
+    <link rel="stylesheet" href="styles.css?v=1" />
+  </head>
+  <body>
+    <div class="rebuild-bar" role="status">
+      <strong>重建版 · 非原始应用</strong>
+      <span>原始源码已不在本机，本页按需求重新实现于 2026-12-29；内容为示例数据。</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="LOOMY 首页">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-name">LOOMY</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#work">作品</a>
+        <a href="#capability">能力</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">BRAND &amp; PORTFOLIO</p>
+        <h1>把复杂的产品，讲成一句能记住的话。</h1>
+        <p class="lead">
+          LOOMY 是一个品牌与作品集展示站点：用一页讲清你是谁、做过什么、怎么联系你。
+          本页是重建版演示，所有作品条目均为示例数据。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">看作品</a>
+          <a class="button" href="#contact">取得联系</a>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-head">
+          <h2>作品</h2>
+          <p class="muted">示例条目：真实项目信息需由你补充后替换。</p>
+        </div>
+        <div class="grid" id="work-grid"><!-- 由 app.js 渲染 --></div>
+      </section>
+
+      <section id="capability" class="section">
+        <div class="section-head">
+          <h2>能力</h2>
+          <p class="muted">三条主线，覆盖从定位到落地。</p>
+        </div>
+        <div class="grid three">
+          <article class="card">
+            <h3>品牌定位</h3>
+            <p>梳理目标人群与差异点，把"我们是谁"压缩成一句可复述的话。</p>
+          </article>
+          <article class="card">
+            <h3>视觉与界面</h3>
+            <p>从字阶、留白到组件规范，保证页面在手机与桌面都站得住。</p>
+          </article>
+          <article class="card">
+            <h3>前端实现</h3>
+            <p>语义化结构、可访问性与性能预算，交付可直接上线的静态站点。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-head">
+          <h2>联系</h2>
+          <p class="muted">表单为演示用途：本页是纯静态站点，<b>不会提交任何数据</b>。</p>
+        </div>
+        <form class="contact card" id="contact-form" novalidate>
+          <label>称呼<input name="name" autocomplete="name" placeholder="怎么称呼你" /></label>
+          <label>邮箱<input name="email" type="email" autocomplete="email" placeholder="name@example.com" /></label>
+          <label class="full">想聊什么<textarea name="message" rows="3" placeholder="一句话说明即可"></textarea></label>
+          <div class="full form-foot">
+            <button class="button primary" type="submit">发送（演示）</button>
+            <span class="hint" id="contact-hint" role="status"></span>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>LOOMY · 重建版演示 · 2026-12-29</p>
+      <p class="muted">非原始应用；原始源码不在本机，本页为按需求重新实现的静态站点，不含后端与真实数据。</p>
+    </footer>
+
+    <script src="app.js?v=1"></script>
+  </body>
+</html>
